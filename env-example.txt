@@ -1,0 +1,6 @@
+# Telegram Bot Token
+# Get it from @BotFather on Telegram
+BOT_TOKEN=your_bot_token_here
+
+# Your investment channel or video link
+CHANNEL_LINK=https://t.me/your_channel

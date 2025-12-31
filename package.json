@@ -1,0 +1,22 @@
+{
+  "name": "investors-new-year-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot that sends randomized New Year wishes to investors",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "new-year",
+    "investors"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
